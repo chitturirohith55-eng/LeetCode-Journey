@@ -9,25 +9,12 @@ and building consistency.
 - Solve one problem every day.
 - Strengthen Data Structures and Algorithms.
 - Improve logical thinking and optimization skills.
-- Maintain consistent GitHub contributions and Consistency.
+- Maintain consistent GitHub contributions.
 
 
 **Started on January 1, 2027**
 *Consistency over perfection.*
 *Plan C's For Combat*
-
-
-## 📊 Progress Tracker
-
-------------------------
-| Metric       | Count |
-|--------------|-------|
-| Easy         |   0   |
-| Medium       |   0   |
-| Hard         |   0   | 
-| Total Solved |   0   |
-------------------------
-
 
 <!-- AUTO-START -->
 

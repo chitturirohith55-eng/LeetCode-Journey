@@ -35,14 +35,20 @@ and building consistency.
 
 | Difficulty | Solved |
 |------------|--------|
-| Easy | 0 |
+| Easy | 1 |
 | Medium | 0 |
 | Hard | 0 |
-| **Total** | **0** |
+| **Total** | **1** |
 
-- Days completed in 2027: 0/365
-- Current streak: 0 days
-- Longest streak: 0 days
+- Days completed in 2027: 1/365
+- Current streak: 1 days
+- Longest streak: 1 days
 
+
+## January 2027
+
+| Date | Problem | Difficulty | Topic | Solution |
+|------|---------|------------|-------|----------|
+| 01 Jan | 278. First Bad Version | Easy | Binary Search, Interactive | [C++](2027/01-January/01-LC-0278.cpp) |
 
 <!-- AUTO-END -->

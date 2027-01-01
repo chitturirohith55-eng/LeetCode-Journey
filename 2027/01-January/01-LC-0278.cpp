@@ -1,8 +1,8 @@
-//Problem : First Bad Version
-//Difficulty : Easy
-//Topic : Binary Search, Interactive
+// Problem: First Bad Version
+// Difficulty: Easy
+// Topic: Binary Search, Interactive
 // The API isBadVersion is defined.
-// bool isBadVersion(int version);
+// bool isBadVersion(int version).
 
 class Solution {
 public:

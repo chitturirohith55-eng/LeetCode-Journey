@@ -22,14 +22,14 @@ and building consistency.
 
 | Difficulty | Solved |
 |------------|--------|
-| Easy | 1 |
+| Easy | 2 |
 | Medium | 0 |
 | Hard | 0 |
-| **Total** | **1** |
+| **Total** | **2** |
 
-- Days completed in 2027: 1/365
-- Current streak: 1 days
-- Longest streak: 1 days
+- Days completed in 2027: 2/365
+- Current streak: 2 days
+- Longest streak: 2 days
 
 
 ## January 2027
@@ -37,5 +37,6 @@ and building consistency.
 | Date | Problem | Difficulty | Topic | Solution |
 |------|---------|------------|-------|----------|
 | 01 Jan | 278. First Bad Version | Easy | Binary Search, Interactive | [C++](2027/01-January/01-LC-0278.cpp) |
+| 02 Jan | 1796. Second Largest Digit in a String | Easy | Mid Level ,Hash Table, String, Biweekly Contest 48 | [C++](2027/01-January/02-LC-1796.cpp) |
 
 <!-- AUTO-END -->
